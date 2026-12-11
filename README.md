@@ -41,6 +41,7 @@
 
 ## Headers
 - [Security Headers](https://securityheaders.com/) - Check your website's HTTP response headers for security.
+- [FixSecurityHeaders](https://fixsecurityheaders.com/) - Free header scanner that grades your site and gives copy-paste fixes for your stack (nginx, Apache, IIS, Cloudflare, Vercel, Next.js, WordPress and more).
 
 ### Content-Security-Policy 
 #### 📚Learn
